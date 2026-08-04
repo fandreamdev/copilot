@@ -14,7 +14,7 @@
 | Rust tests | PASS | 11 tests: migrations, restart, transaction, lock, contract, SSE/provider |
 | Rust format/Clippy | PASS | `cargo fmt --check`; all targets with `-D warnings` |
 | Production frontend build | PASS | Vite build, largest chunk 400.69 kB |
-| Secret scan | PASS | 96 files; no key/private-key/bearer patterns |
+| Secret scan | PASS | 94 tracked files; no key/private-key/bearer patterns |
 | Windows credential store | PASS | disposable write/exist/delete probe; entry removed |
 | Chinese FTS benchmark | PASS | trigram selected; full expected-result recall in smoke corpus |
 
