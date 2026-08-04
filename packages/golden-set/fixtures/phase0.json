@@ -1,0 +1,13 @@
+[
+  {"id":"P0-GOLD-01","genre":"末日囤货","task_type":"generate","input":{"scene_goal":"确认冷库安全","source_text":"冷库门缓缓打开。","hard_constraints":["不得透露备用仓"]},"expect":{"must_include":["冷库"],"must_not_include":["备用仓"]}},
+  {"id":"P0-GOLD-02","genre":"末日囤货","task_type":"continue","input":{"scene_goal":"制造门外威胁","source_text":"手电闪了两下。","hard_constraints":["发电机尚未启动"]},"expect":{"must_include":["脚步"],"must_not_include":["灯火通明"]}},
+  {"id":"P0-GOLD-03","genre":"末日囤货","task_type":"expand","input":{"scene_goal":"表现谨慎","source_text":"林默停下。","hard_constraints":["林默不知道周婧的秘密"]},"expect":{"must_include":["观察"],"must_not_include":["周婧的秘密"]}},
+  {"id":"P0-GOLD-04","genre":"末日囤货","task_type":"dialogue_polish","input":{"scene_goal":"压低冲突","source_text":"你别动。她说。","hard_constraints":["不改变说话人"]},"expect":{"must_include":["别动"],"must_not_include":["他喊道"]}},
+  {"id":"P0-GOLD-05","genre":"二次元同人","task_type":"generate","input":{"scene_goal":"社团教室初遇","source_text":"放学铃响了。","hard_constraints":["不使用原作专有角色"]},"expect":{"must_include":["社团"],"must_not_include":["原作角色"]}},
+  {"id":"P0-GOLD-06","genre":"二次元同人","task_type":"continue","input":{"scene_goal":"用动作区分角色","source_text":"两人同时看向门口。","hard_constraints":["保持轻喜剧"]},"expect":{"must_include":["门"],"must_not_include":["死亡"]}},
+  {"id":"P0-GOLD-07","genre":"二次元同人","task_type":"dialogue_polish","input":{"scene_goal":"口语自然","source_text":"我认为这个计划存在不可行性。","hard_constraints":["信息不变"]},"expect":{"must_include":["计划"],"must_not_include":["新事实"]}},
+  {"id":"P0-GOLD-08","genre":"武侠修仙","task_type":"generate","input":{"scene_goal":"山门试剑","source_text":"雨落青石阶。","hard_constraints":["主角尚未筑基"]},"expect":{"must_include":["剑"],"must_not_include":["御剑飞行"]}},
+  {"id":"P0-GOLD-09","genre":"武侠修仙","task_type":"expand","input":{"scene_goal":"强化招式代价","source_text":"他递出一剑。","hard_constraints":["右臂有旧伤"]},"expect":{"must_include":["右臂"],"must_not_include":["毫无代价"]}},
+  {"id":"P0-GOLD-10","genre":"武侠修仙","task_type":"continue","input":{"scene_goal":"保留悬念","source_text":"石门后传来钟声。","hard_constraints":["不揭示幕后人"]},"expect":{"must_include":["钟声"],"must_not_include":["幕后人是"]}}
+]
+

@@ -1,0 +1,8 @@
+{
+  "template_id": "scene-writer",
+  "version": "0.1.0",
+  "status": "phase0-poc",
+  "output_schema": "novel-copilot://schema/golden-case-v1",
+  "mock_only": true
+}
+
