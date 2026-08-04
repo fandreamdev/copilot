@@ -14,4 +14,3 @@ The eight decisions below were accepted in the architecture baseline on 2026-08-
 | ADR-008 | OS-only credentials | Accepted | Windows Credential Manager probe/secret scan |
 
 G0 technical sign-off is recorded in `artifacts/test-reports/G0/phase0-verification.md` after the reproducible verification commands complete.
-

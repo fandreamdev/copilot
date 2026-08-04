@@ -66,4 +66,3 @@ export async function hashText(text: string): Promise<string> {
 export async function candidateIsCurrent(baseHash: string, currentText: string): Promise<boolean> {
   return baseHash === (await hashText(currentText));
 }
-

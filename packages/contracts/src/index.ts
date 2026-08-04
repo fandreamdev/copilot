@@ -37,4 +37,3 @@ export interface PersistedScene {
   content_hash: string;
   saved_at: string;
 }
-

@@ -27,4 +27,3 @@ if (findings.length) {
   process.exit(1);
 }
 console.log(`Secret scan passed (${files.length} files).`);
-

@@ -142,4 +142,3 @@ CREATE TABLE audit_events (
   metadata_json TEXT NOT NULL DEFAULT '{}' CHECK(json_valid(metadata_json)),
   created_at TEXT NOT NULL
 ) STRICT;
-

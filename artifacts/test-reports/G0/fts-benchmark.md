@@ -13,4 +13,3 @@
 | Application bigram + FTS5 | 300,000 | 105.467 ms | Extra preprocessing and storage contract |
 
 Decision: select FTS5 `trigram` for MVP manuscript search. Use structured exact entity lookup for one/two-character terms. Re-run against the Phase 6 large-project fixture before release; this Phase 0 smoke result does not claim the final 3-million-character P95 threshold.
-

@@ -9,4 +9,3 @@ Use SQLite FTS5 `trigram` for manuscript recall. Keep structured filters before 
 The Phase 0 benchmark used 3,000 Chinese documents and 500 queries. `unicode61` returned no continuous-substring hits; trigram and application bigram both returned all expected hits. Trigram was faster and required no additional tokenizer runtime.
 
 Consequences: queries shorter than three Unicode characters require exact entity lookup or a fallback. Index size must be monitored at large-project scale. A future tokenizer must beat the checked-in benchmark and packaging constraints before superseding this record.
-

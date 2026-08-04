@@ -20,4 +20,3 @@ cargo run --manifest-path apps/desktop/src-tauri/Cargo.toml --example credential
 7. Open credential settings and save a disposable key. Confirm only an existence result is exposed; delete the entry after the test.
 
 Automated tests cover the same invariants without requiring a paid model or network. Manual IME behavior must still be sampled with the team's target Windows IMEs because jsdom can validate composition/Selection transactions but not native candidate-window rendering.
-

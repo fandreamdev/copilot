@@ -12,4 +12,3 @@
   "dependencies": { "@tiptap/core": "^3.4.1", "@tiptap/pm": "^3.4.1" },
   "devDependencies": { "typescript": "^5.9.2", "vitest": "^3.2.4" }
 }
-

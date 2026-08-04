@@ -28,4 +28,3 @@ jobs:
       - run: pnpm check:rust
       - run: pnpm build
       - run: pnpm check:secrets
-

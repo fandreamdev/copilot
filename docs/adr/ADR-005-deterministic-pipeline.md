@@ -9,4 +9,3 @@ Keep orchestration, state transitions, Schema validation, budgets, and writes in
 Alternatives considered: an agent framework owning tools and transactions. This would make authoritative state transitions difficult to audit.
 
 Consequences: the team maintains adapters and orchestration. Prompt and Schema versions remain traceable. The Phase 0 offline Mock is the contract reference and can be replaced without changing application state rules.
-

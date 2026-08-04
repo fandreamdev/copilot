@@ -10,4 +10,3 @@
   {"id":"P0-GOLD-09","genre":"武侠修仙","task_type":"expand","input":{"scene_goal":"强化招式代价","source_text":"他递出一剑。","hard_constraints":["右臂有旧伤"]},"expect":{"must_include":["右臂"],"must_not_include":["毫无代价"]}},
   {"id":"P0-GOLD-10","genre":"武侠修仙","task_type":"continue","input":{"scene_goal":"保留悬念","source_text":"石门后传来钟声。","hard_constraints":["不揭示幕后人"]},"expect":{"must_include":["钟声"],"must_not_include":["幕后人是"]}}
 ]
-

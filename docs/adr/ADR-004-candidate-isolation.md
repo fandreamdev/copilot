@@ -9,4 +9,3 @@ All model output remains Candidate state until explicit acceptance. Acceptance c
 Alternatives considered: live insertion and background overwrite. Both can corrupt authoritative text and interrupt IME/Selection.
 
 Consequences: acceptance adds one user action. Stale candidates are rejected rather than fuzzily applied. Candidate state can be discarded without changing manuscript state.
-

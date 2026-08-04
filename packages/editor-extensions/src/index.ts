@@ -31,4 +31,3 @@ export const SceneBlock = Node.create({
     ];
   }
 });
-

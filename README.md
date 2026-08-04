@@ -11,4 +11,3 @@ corepack pnpm tauri dev
 ```
 
 Run the complete G0 evidence suite with `corepack pnpm g0:verify`.
-

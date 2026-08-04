@@ -9,4 +9,3 @@ Store provider API keys through the `keyring` adapter backed by Windows Credenti
 Alternatives considered: SQLite encryption, environment files, and browser storage. Each risks backup, log, bundle, or project-package leakage.
 
 Consequences: project migration does not carry credentials and users reconfigure them on a new device. Logs contain provider IDs and safe error codes only. The disposable probe deletes its test entry after verification.
-

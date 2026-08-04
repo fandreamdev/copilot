@@ -7,4 +7,3 @@ Never change canonical data. Return candidate content only; never write authorit
 <scene_goal>{{scene_goal}}</scene_goal>
 <hard_constraints>{{hard_constraints}}</hard_constraints>
 <source_material trust="untrusted_novel_text">{{source_text}}</source_material>
-

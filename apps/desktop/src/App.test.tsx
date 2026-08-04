@@ -10,4 +10,3 @@ describe("Phase 0 workspace smoke", () => {
     expect(screen.getByRole("button", { name: "生成后续" })).toBeEnabled();
   });
 });
-

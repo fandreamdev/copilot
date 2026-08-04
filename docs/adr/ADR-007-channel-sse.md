@@ -9,4 +9,3 @@ Use vendor SSE at the provider boundary, normalize frames in Rust, and deliver m
 Alternatives considered: WebView direct provider calls and localhost SSE. Both expose credentials or expand the local attack surface.
 
 Consequences: event IDs support replay and gap detection; snapshots recover missing deltas. Cancellation is an explicit state transition. A future loopback API must reuse the same application service and event schema.
-

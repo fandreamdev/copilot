@@ -18,4 +18,3 @@ CREATE VIRTUAL TABLE manuscript_fts USING fts5(
 UPDATE app_meta
 SET value = '2', updated_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now')
 WHERE key = 'schema_version';
-

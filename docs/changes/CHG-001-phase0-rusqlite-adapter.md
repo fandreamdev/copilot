@@ -20,4 +20,3 @@ The execution plan's tool table names SQLx, while the authoritative architecture
 ## Rollback
 
 If Phase 1 needs SQLx pooling or compile-time queries, replace only the Infrastructure Repository implementation, run both adapters against the migration fixtures, then remove `rusqlite`. Mixing drivers in production remains prohibited.
-

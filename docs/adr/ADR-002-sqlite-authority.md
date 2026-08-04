@@ -9,4 +9,3 @@ Use bundled SQLite with WAL, foreign keys, JSON1, FTS5, and one Repository abstr
 Alternatives considered: embedded document stores, PostgreSQL, and mixed SQL libraries. They add deployment or transaction ambiguity without improving the single-user MVP.
 
 Consequences: migrations are explicit and forward-only; failure recovery uses backups and transactions. Multi-user collaboration requires a future architecture change. Replacing SQLite requires export/import parity before rollback.
-
