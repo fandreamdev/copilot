@@ -1,0 +1,11 @@
+node_modules/
+dist/
+target/
+*.db
+*.db-shm
+*.db-wal
+*.log
+playwright-report/
+test-results/
+artifacts/test-reports/**/*.xml
+!.gitkeep
