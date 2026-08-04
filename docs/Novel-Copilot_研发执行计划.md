@@ -285,6 +285,25 @@ G0 必须同时满足：
 
 G0 未通过时不得进入 AI 功能开发；允许延长 Phase 0 或降级非核心 UI。
 
+## 5.4 Phase 0 实际进度（2026-08-04）
+
+| ID | 状态 | 验收证据 |
+|---|---|---|
+| P0-01 | ✅ 完成 | pnpm/Tauri 2/React/Rust Monorepo；Windows `tauri dev` 已启动响应窗口 |
+| P0-02 | ✅ 完成 | `.github/workflows/quality.yml`；lint/test/build/Clippy/secret scan 总门禁通过 |
+| P0-03 | ✅ 完成 | Draft 2020-12 Schema Registry；TS/Rust 对同一 valid/invalid fixture 结果一致 |
+| P0-04 | ✅ 完成 | `0001_initial.sql/0002_indexes.sql`；六核心表、支持表、FTS 迁移及重启幂等测试通过 |
+| P0-05 | ✅ 完成 | Repository 事务、乐观锁、失败回滚测试通过；驱动选择见 CHG-001/ADR-002 |
+| P0-06 | ✅ 完成 | TipTap `SceneBlock`、中文 composition/Selection/锚点测试和三栏 Workspace 完成 |
+| P0-07 | ✅ 完成 | 700ms SQLite 自动保存、同步恢复缓冲、base hash、Diff、显式采纳和一次撤销完成 |
+| P0-08 | ✅ 完成 | Mock Provider 的 SSE 解析、Tauri Channel、delta/usage/cancel/reconnect 测试通过 |
+| P0-09 | ✅ 完成 | Windows Credential Manager disposable write/exist/delete 探针通过，测试条目已删除 |
+| P0-10 | ✅ 完成 | 3,000 文档/500 查询基准完成；选择 FTS5 trigram，见 ADR-006/FTS 报告 |
+| P0-11 | ✅ 完成 | 三题材 10 条 Golden fixture；离线 deterministic Mock contract 全部通过 |
+| P0-12 | ✅ 完成 | ADR-001～008 状态 Accepted；G0 验证记录已归档 |
+
+G0 结果：**PASS**。验收命令为 `corepack pnpm g0:verify`；工程记录、运行证据、限制和复现步骤分别见 `artifacts/test-reports/G0/phase0-verification.md`、`docs/phase0-runbook.md`。当前 P0/P1 阻断缺陷为 0，Phase 0 完成度 12/12（100%）。
+
 ---
 
 # 6. Phase 1：本地创作骨架（W3～W4）
