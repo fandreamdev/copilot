@@ -1,0 +1,9 @@
+{
+  "id": 2,
+  "event": "candidate.delta",
+  "task_id": "task_phase0",
+  "trace_id": "trace_phase0",
+  "timestamp": "not-a-date",
+  "payload": { "candidate_id": "candidate_phase0", "seq": -1 }
+}
+

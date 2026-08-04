@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "novel-copilot://schema/task-stream-event-v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "event", "task_id", "trace_id", "timestamp", "payload"],
+  "properties": {
+    "id": { "type": "integer", "minimum": 0 },
+    "event": {
+      "enum": ["task.status", "candidate.delta", "candidate.snapshot", "usage.update", "task.completed", "task.failed", "heartbeat"]
+    },
+    "task_id": { "type": "string", "minLength": 1 },
+    "trace_id": { "type": "string", "minLength": 1 },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "payload": { "type": "object" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "event": { "const": "candidate.delta" } } },
+      "then": {
+        "properties": {
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["candidate_id", "seq", "text"],
+            "properties": {
+              "candidate_id": { "type": "string", "minLength": 1 },
+              "seq": { "type": "integer", "minimum": 0 },
+              "text": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "event": { "const": "task.completed" } } },
+      "then": {
+        "properties": {
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["candidate_id", "last_seq", "content_hash", "is_truncated"],
+            "properties": {
+              "candidate_id": { "type": "string", "minLength": 1 },
+              "last_seq": { "type": "integer", "minimum": 0 },
+              "content_hash": { "type": "string", "pattern": "^sha256:[a-f0-9]{64}$" },
+              "is_truncated": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
+

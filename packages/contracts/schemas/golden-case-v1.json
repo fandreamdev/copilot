@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "novel-copilot://schema/golden-case-v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "genre", "task_type", "input", "expect"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^P0-GOLD-[0-9]{2}$" },
+    "genre": { "enum": ["末日囤货", "二次元同人", "武侠修仙"] },
+    "task_type": { "enum": ["generate", "continue", "expand", "dialogue_polish"] },
+    "input": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scene_goal", "source_text", "hard_constraints"],
+      "properties": {
+        "scene_goal": { "type": "string", "minLength": 1 },
+        "source_text": { "type": "string" },
+        "hard_constraints": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "expect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["must_include", "must_not_include"],
+      "properties": {
+        "must_include": { "type": "array", "items": { "type": "string" } },
+        "must_not_include": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}
+

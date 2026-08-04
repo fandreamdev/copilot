@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "novel-copilot://schema/scene-save-request-v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["scene_id", "content_json", "plain_text", "expected_version", "content_hash"],
+  "properties": {
+    "scene_id": { "type": "string", "minLength": 1 },
+    "content_json": { "type": "object" },
+    "plain_text": { "type": "string" },
+    "expected_version": { "type": "integer", "minimum": 0 },
+    "content_hash": { "type": "string", "pattern": "^sha256:[a-f0-9]{64}$" }
+  }
+}
+

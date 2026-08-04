@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "novel-copilot://schema/editor-scene-block-v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["type", "attrs", "content"],
+  "properties": {
+    "type": { "const": "scene" },
+    "attrs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sceneId", "textVersionId", "outlineVersionId", "status"],
+      "properties": {
+        "sceneId": { "type": "string", "minLength": 1 },
+        "textVersionId": { "type": "string", "minLength": 1 },
+        "outlineVersionId": { "type": "string", "minLength": 1 },
+        "status": { "enum": ["working", "accepted", "locked"] }
+      }
+    },
+    "content": { "type": "array", "minItems": 1, "items": { "type": "object" } }
+  }
+}
+

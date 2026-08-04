@@ -1,0 +1,11 @@
+{
+  "type": "scene",
+  "attrs": {
+    "sceneId": "scene_phase0",
+    "textVersionId": "content_phase0_v1",
+    "outlineVersionId": "outline_phase0_v1",
+    "status": "working"
+  },
+  "content": [{ "type": "paragraph", "content": [{ "type": "text", "text": "冷库门缓缓打开。" }] }]
+}
+
